@@ -46,3 +46,6 @@ tools/bundle.sh          # -> build/drumpadkids.aab, signed with the upload key 
 ```
 
 The listing text, Play Console form answers, graphics and the privacy policy page are in [docs/store/](docs/store/).
+
+## License
+Code: MIT (see LICENSE). The audio clips are excluded; see `app/src/main/assets/animals/CREDITS.txt`.
