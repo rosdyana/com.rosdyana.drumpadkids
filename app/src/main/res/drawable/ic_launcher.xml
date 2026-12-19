@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drum on a warm tile. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#F2603A" android:pathData="M24,8h60a16,16 0,0 1,16 16v60a16,16 0,0 1,-16 16h-60a16,16 0,0 1,-16 -16v-60a16,16 0,0 1,16 -16z" />
+    <path android:fillColor="#FFF3D6" android:pathData="M24,50a30,10 0,1 0,60 0a30,10 0,1 0,-60 0z" />
+    <path android:fillColor="#FFD23F" android:pathData="M24,50v20a30,10 0,0 0,60 0v-20a30,10 0,0 1,-60 0z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M30,22l26,24M78,22l-26,24" />
+</vector>

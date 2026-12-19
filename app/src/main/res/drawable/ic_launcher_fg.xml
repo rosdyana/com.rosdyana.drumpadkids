@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive-icon foreground: drum + sticks inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFF3D6" android:pathData="M30,52a24,8 0,1 0,48 0a24,8 0,1 0,-48 0z" />
+    <path android:fillColor="#FFD23F" android:pathData="M30,52v16a24,8 0,0 0,48 0v-16a24,8 0,0 1,-48 0z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="4.5" android:strokeLineCap="round"
+        android:pathData="M35,30l20,19M73,30l-20,19" />
+</vector>

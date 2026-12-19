@@ -1,0 +1,16 @@
+Animal sounds: generated with ElevenLabs Sound Effects (eleven_text_to_sound_v2), 2026-12-19.
+Trimmed and re-encoded by tools/encode-animals.sh.
+
+dog    "A friendly medium-sized dog barking twice, woof woof"   0.00-1.00 s
+cat    "A cute house cat meowing once, clear single meow"       0.00-0.65 s
+cow    "A cow mooing once, long deep moo"                        0.00-1.40 s
+duck   "A duck quacking twice, quack quack"                      0.00-0.90 s
+sheep  "A sheep bleating once, baa"                              0.00-1.50 s
+bird   "A small songbird chirping a short cheerful tweet tweet"  0.00-1.35 s
+(each prompt ended with ", close-up, isolated, no background noise"; duration set, prompt_influence 0.6)
+
+Previous CC0 set (BigSoundBank / Freesound): see docs/DESIGN.md, "Animal sound history".
+
+Drums (drums/), vehicles (vehicles/) and the mode-switch sound (fx/switch) were also generated with
+ElevenLabs Sound Effects on 2026-12-19. Kick, snare, clap, tom and cymbal are ElevenLabs. The hi-hat
+and the music notes are synthesized in code (Synth.java). Prompts and trims are in docs/DESIGN.md.

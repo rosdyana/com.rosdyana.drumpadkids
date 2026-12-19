@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <rect width="1024" height="500" fill="#2B1A12"/>
+  <g transform="translate(560,40)">
+    <rect x="0"   y="0"   width="130" height="130" rx="30" fill="#E53935"/>
+    <rect x="148" y="0"   width="130" height="130" rx="30" fill="#1E88E5"/>
+    <rect x="296" y="0"   width="130" height="130" rx="30" fill="#FDD835"/>
+    <rect x="0"   y="148" width="130" height="130" rx="30" fill="#8E24AA"/>
+    <rect x="148" y="148" width="130" height="130" rx="30" fill="#FB8C00"/>
+    <rect x="296" y="148" width="130" height="130" rx="30" fill="#43A047"/>
+    <rect x="0"   y="296" width="130" height="130" rx="30" fill="#EC407A"/>
+    <rect x="148" y="296" width="130" height="130" rx="30" fill="#42A5F5"/>
+    <rect x="296" y="296" width="130" height="130" rx="30" fill="#FFCA28"/>
+    <g fill="#FFFFFF" fill-opacity="0.95">
+      <circle cx="65" cy="65" r="38"/>
+      <path transform="translate(213,65) scale(40)" d="M0,-0.9L0.24,-0.33 0.86,-0.28 0.39,0.13 0.53,0.73 0,0.41 -0.53,0.73 -0.39,0.13 -0.86,-0.28 -0.24,-0.33Z"/>
+      <g transform="translate(361,70)"><circle cx="-17" cy="-10" r="20"/><circle cx="17" cy="-10" r="20"/><path d="M-35,-2 L0,34 L35,-2Z"/></g>
+      <path transform="translate(65,213) scale(40)" d="M0,-0.8L0.85,0.65 -0.85,0.65Z"/>
+      <circle cx="213" cy="213" r="30"/><path fill="#8D5A2B" d="M186,190 C172,192 170,222 180,232 C188,226 192,206 192,196Z M240,190 C254,192 256,222 246,232 C238,226 234,206 234,196Z"/><circle cx="361" cy="213" r="28"/><circle cx="338" cy="195" r="13"/><circle cx="361" cy="186" r="14"/><circle cx="384" cy="195" r="13"/><circle cx="333" cy="218" r="12"/><circle cx="389" cy="218" r="12"/>
+      <circle cx="65" cy="364" r="28"/><path d="M41,352 L44,322 L64,342Z M89,352 L86,322 L66,342Z"/><circle cx="213" cy="361" r="28"/><path d="M188,340 L180,318 L198,334Z M238,340 L246,318 L228,334Z"/><circle cx="361" cy="361" r="28"/>
+    </g>
+    <g fill="#2B1A12">
+      <circle cx="65" cy="65" r="22"/><circle cx="65" cy="65" r="12" fill="#FFFFFF"/>
+      <circle cx="202" cy="205" r="4"/><circle cx="224" cy="205" r="4"/>
+      <circle cx="350" cy="205" r="4"/><circle cx="372" cy="205" r="4"/>
+      <circle cx="54" cy="355" r="4"/><circle cx="76" cy="355" r="4"/>
+      <circle cx="202" cy="355" r="4"/><circle cx="224" cy="355" r="4"/>
+      <circle cx="350" cy="355" r="4"/><circle cx="372" cy="355" r="4"/><path fill="#FB8C00" d="M352,366 L370,366 L361,378Z"/><ellipse cx="213" cy="374" rx="15" ry="9" fill="#F8BBD0"/>
+    </g>
+  </g>
+  <g fill="#FFD23F"><circle cx="520" cy="90" r="7"/><circle cx="40" cy="430" r="6"/><circle cx="1000" cy="470" r="5"/></g>
+  <g fill="#FFFFFF"><circle cx="500" cy="420" r="5"/><circle cx="70" cy="60" r="4"/></g>
+  <text x="56" y="215" font-family="Arial Rounded MT Bold, Arial, Helvetica, sans-serif" font-weight="bold" font-size="76" fill="#FFF3D6">Drum Pad</text>
+  <text x="56" y="300" font-family="Arial Rounded MT Bold, Arial, Helvetica, sans-serif" font-weight="bold" font-size="76" fill="#FFD23F">Kids</text>
+  <text x="58" y="360" font-family="Arial Rounded MT Bold, Arial, Helvetica, sans-serif" font-size="28" fill="#F2C9A8">Drums · Music · Animals</text>
+</svg>
