@@ -17,7 +17,7 @@ ASSETS=""
   --manifest app/src/main/AndroidManifest.xml "$OUT/res/res.zip"
 
 javac -encoding UTF-8 --release 11 -nowarn -classpath "$JAR" -d "$OUT/classes" $(find app/src/main/java -name '*.java')
-"$BT/d8" --release --min-api 21 --lib "$JAR" --output "$OUT/dex" $(find "$OUT/classes" -name '*.class')
+"$BT/d8" --release --min-api 24 --lib "$JAR" --output "$OUT/dex" $(find "$OUT/classes" -name '*.class')
 (cd "$OUT/dex" && zip -q -X ../unsigned.apk classes.dex)
 
 "$BT/zipalign" -f -p 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
