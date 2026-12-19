@@ -4,7 +4,7 @@
 - Package: `com.pemudajawa.drumpadkids` (permanent)
 - Category: Music & Audio, or Education. Tags: Kids, Music.
 - Contains ads: No. In-app purchases: No.
-- Privacy policy URL: `https://rosdyana.github.io/com.rosdyana.drumpadkids/store/privacy.html` (GitHub Pages, served from docs/)
+- Privacy policy URL: `https://gh.rosdyanakusuma.com/com.rosdyana.drumpadkids/store/privacy.html` (GitHub Pages, served from docs/)
 
 ## Graphics (this folder)
 - App icon: `icon-512.png` (512×512, 32-bit PNG)
